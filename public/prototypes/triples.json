@@ -1,0 +1,1498 @@
+{
+  "_types": [
+    "person",
+    "technology",
+    "mechanism",
+    "phenomenon",
+    "discipline",
+    "concept",
+    "metaphor",
+    "principle",
+    "method"
+  ],
+  "_predicates": [
+    "attributed-to",
+    "structured-as",
+    "counters",
+    "reinforces",
+    "contrasted-with",
+    "demonstrates",
+    "lacks",
+    "caused-by",
+    "metaphor-for",
+    "inaccessible-via",
+    "instance-of",
+    "characterised-as",
+    "coined-by",
+    "defined-as",
+    "theorised-by",
+    "exhibits",
+    "violates",
+    "presupposes",
+    "leads-to",
+    "breaks-down-for",
+    "better-fits",
+    "risks",
+    "incompatible-with",
+    "generates",
+    "requires"
+  ],
+  "topics": {
+    "g-w-f-hegel": {
+      "label": "G W F Hegel",
+      "type": "person"
+    },
+    "andrej-karpathy": {
+      "label": "Andrej Karpathy",
+      "type": "person"
+    },
+    "harry-g-frankfurt": {
+      "label": "Harry G. Frankfurt",
+      "type": "person"
+    },
+    "paul-grice": {
+      "label": "Paul Grice",
+      "type": "person"
+    },
+    "bender-and-gebru": {
+      "label": "Bender and Gebru",
+      "type": "person"
+    },
+    "timnit-gebru": {
+      "label": "Timnit Gebru",
+      "type": "person"
+    },
+    "emily-bender": {
+      "label": "Emily Bender",
+      "type": "person"
+    },
+    "herbert-clark": {
+      "label": "Herbert Clark",
+      "type": "person"
+    },
+    "susan-brennan": {
+      "label": "Susan Brennan",
+      "type": "person"
+    },
+    "lucy-suchman": {
+      "label": "Lucy Suchman",
+      "type": "person"
+    },
+    "helena-rodemann": {
+      "label": "Helena Rodemann",
+      "type": "person"
+    },
+    "jakob-nielsen": {
+      "label": "Jakob Nielsen",
+      "type": "person"
+    },
+    "don-norman": {
+      "label": "Don Norman",
+      "type": "person"
+    },
+    "llms": {
+      "label": "LLMs",
+      "type": "technology",
+      "domain": "ai",
+      "role": "instrument"
+    },
+    "chatgpt": {
+      "label": "ChatGPT",
+      "type": "technology",
+      "domain": "ai"
+    },
+    "genai": {
+      "label": "GenAI",
+      "type": "technology",
+      "domain": "ai"
+    },
+    "agentic-ai": {
+      "label": "Agentic AI",
+      "type": "technology",
+      "domain": "ai"
+    },
+    "jasper-ai": {
+      "label": "Jasper.ai",
+      "type": "technology",
+      "domain": "ai"
+    },
+    "conversational-interface": {
+      "label": "Conversational interface",
+      "type": "technology",
+      "domain": "linguistics"
+    },
+    "context-window": {
+      "label": "Context window",
+      "type": "mechanism",
+      "domain": "ai",
+      "role": "instrument"
+    },
+    "system-prompt": {
+      "label": "System prompt",
+      "type": "mechanism",
+      "domain": "ai",
+      "role": "instrument"
+    },
+    "context-engineering": {
+      "label": "Context engineering",
+      "type": "concept",
+      "domain": "ai"
+    },
+    "context-design": {
+      "label": "Context design",
+      "type": "discipline",
+      "domain": "design",
+      "role": "position"
+    },
+    "semantic-information-types": {
+      "label": "Semantic information types",
+      "type": "discipline",
+      "domain": "design"
+    },
+    "information-architecture": {
+      "label": "Information architecture",
+      "type": "discipline",
+      "domain": "design",
+      "role": "instrument"
+    },
+    "instructional-design": {
+      "label": "Instructional design",
+      "type": "discipline",
+      "domain": "design"
+    },
+    "information-mapping": {
+      "label": "Information mapping",
+      "type": "discipline",
+      "domain": "design"
+    },
+    "topic-based-writing": {
+      "label": "Topic-based writing",
+      "type": "discipline",
+      "domain": "design"
+    },
+    "technical-authoring": {
+      "label": "Technical authoring",
+      "type": "discipline",
+      "domain": "design"
+    },
+    "dialectical-thinking": {
+      "label": "Dialectical thinking",
+      "type": "method",
+      "domain": "philosophy",
+      "role": "framework"
+    },
+    "thesis-antithesis-synthesis": {
+      "label": "Thesis-antithesis-synthesis",
+      "type": "method",
+      "domain": "philosophy",
+      "role": "framework"
+    },
+    "epistemic-bias": {
+      "label": "Epistemic bias",
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "framework"
+    },
+    "conviction": {
+      "label": "Conviction",
+      "type": "concept",
+      "domain": "philosophy"
+    },
+    "opinion": {
+      "label": "Opinion",
+      "type": "concept",
+      "domain": "philosophy"
+    },
+    "rhetoric": {
+      "label": "Rhetoric",
+      "type": "method",
+      "domain": "linguistics"
+    },
+    "argument": {
+      "label": "Argument",
+      "type": "method",
+      "domain": "linguistics"
+    },
+    "ground-truth": {
+      "label": "Ground truth",
+      "type": "concept",
+      "domain": "philosophy"
+    },
+    "indifference-to-truth": {
+      "label": "Indifference to truth",
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "counter-position"
+    },
+    "bullshit": {
+      "label": "Bullshit",
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "counter-position"
+    },
+    "stochastic-parrot": {
+      "label": "Stochastic parrot",
+      "type": "concept",
+      "domain": "ai",
+      "role": "framework"
+    },
+    "llm-hallucinations": {
+      "label": "LLM hallucinations",
+      "type": "phenomenon",
+      "domain": "ai"
+    },
+    "confabulation": {
+      "label": "Confabulation",
+      "type": "phenomenon",
+      "domain": "ai"
+    },
+    "probabilistic-word-prediction": {
+      "label": "Probabilistic word prediction",
+      "type": "mechanism",
+      "domain": "ai"
+    },
+    "missing-fundamental": {
+      "label": "Missing fundamental",
+      "type": "concept",
+      "domain": "philosophy"
+    },
+    "grices-maxim-of-quality": {
+      "label": "Grice's maxim of quality",
+      "type": "principle",
+      "domain": "linguistics",
+      "role": "framework"
+    },
+    "conversational-grounding": {
+      "label": "Conversational grounding",
+      "type": "principle",
+      "domain": "linguistics",
+      "role": "framework"
+    },
+    "conversation-metaphor": {
+      "label": "Conversation metaphor",
+      "type": "metaphor",
+      "domain": "design"
+    },
+    "delegation-metaphor": {
+      "label": "Delegation metaphor",
+      "type": "metaphor",
+      "domain": "design"
+    },
+    "note-taking-metaphor": {
+      "label": "Note-taking metaphor",
+      "type": "metaphor",
+      "domain": "design"
+    },
+    "anthropomorphism": {
+      "label": "Anthropomorphism",
+      "type": "concept",
+      "domain": "design",
+      "role": "counter-position"
+    },
+    "conversation-design": {
+      "label": "Conversation design",
+      "type": "discipline",
+      "domain": "design",
+      "role": "instrument"
+    },
+    "designing-for-doubt": {
+      "label": "Designing for doubt",
+      "type": "discipline",
+      "domain": "design",
+      "role": "position"
+    },
+    "direct-manipulation": {
+      "label": "Direct manipulation",
+      "type": "discipline",
+      "domain": "design"
+    },
+    "cooperative-principle": {
+      "label": "Cooperative principle",
+      "type": "principle",
+      "domain": "linguistics",
+      "role": "framework"
+    },
+    "cognitive-laziness": {
+      "label": "Cognitive laziness",
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "counter-position"
+    },
+    "emotional-labor": {
+      "label": "Emotional labor",
+      "type": "concept",
+      "domain": "design"
+    },
+    "metacognition": {
+      "label": "Metacognition",
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "framework"
+    },
+    "articulation-barrier": {
+      "label": "Articulation barrier",
+      "type": "concept",
+      "domain": "design"
+    },
+    "cognitive-load": {
+      "label": "Cognitive load",
+      "type": "concept",
+      "domain": "design"
+    },
+    "situated-action": {
+      "label": "Situated action",
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "framework"
+    },
+    "accordion-editing": {
+      "label": "Accordion editing",
+      "type": "metaphor",
+      "domain": "design"
+    },
+    "apple-picking": {
+      "label": "Apple picking",
+      "type": "metaphor",
+      "domain": "design"
+    },
+    "inner-dialog-metaphor": {
+      "label": "Inner dialog metaphor",
+      "type": "metaphor",
+      "domain": "design"
+    },
+    "n-katherine-hayles": {
+      "label": "N. Katherine Hayles",
+      "type": "person"
+    },
+    "anthropocentrism": {
+      "label": "Anthropocentrism",
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "counter-position"
+    },
+    "cognitive-assemblage": {
+      "label": "Cognitive assemblage",
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "framework"
+    },
+    "nonconscious-cognition": {
+      "label": "Nonconscious cognition",
+      "type": "concept",
+      "domain": "philosophy"
+    },
+    "umwelt": {
+      "label": "Umwelt",
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "framework"
+    },
+    "digital-garden": {
+      "label": "Digital garden",
+      "type": "metaphor",
+      "domain": "culture",
+      "role": "position"
+    },
+    "stream-metaphor": {
+      "label": "Stream",
+      "type": "metaphor",
+      "domain": "culture"
+    },
+    "maturity-system": {
+      "label": "Maturity system",
+      "type": "concept",
+      "domain": "culture"
+    },
+    "thinking-in-public": {
+      "label": "Thinking in public",
+      "type": "method",
+      "domain": "culture",
+      "role": "position"
+    },
+    "maggie-appleton": {
+      "label": "Maggie Appleton",
+      "type": "person"
+    },
+    "common-ground": {
+      "label": "Common ground",
+      "type": "principle",
+      "domain": "linguistics",
+      "role": "framework"
+    },
+    "least-collaborative-effort": {
+      "label": "Least collaborative effort",
+      "type": "principle",
+      "domain": "linguistics"
+    },
+    "communication-medium": {
+      "label": "Communication medium",
+      "type": "concept",
+      "domain": "culture"
+    },
+    "grounding-gap": {
+      "label": "Grounding gap",
+      "type": "phenomenon",
+      "domain": "ai"
+    },
+    "presumptive-grounding": {
+      "label": "Presumptive grounding",
+      "type": "phenomenon",
+      "domain": "ai"
+    },
+    "preference-optimization": {
+      "label": "Preference optimization",
+      "type": "mechanism",
+      "domain": "ai"
+    },
+    "instruction-tuning": {
+      "label": "Instruction tuning",
+      "type": "mechanism",
+      "domain": "ai"
+    },
+    "omar-shaikh": {
+      "label": "Omar Shaikh",
+      "type": "person"
+    },
+    "diyi-yang": {
+      "label": "Diyi Yang",
+      "type": "person"
+    },
+    "dan-jurafsky": {
+      "label": "Dan Jurafsky",
+      "type": "person"
+    },
+    "claude-code": {
+      "label": "Claude Code",
+      "type": "technology",
+      "domain": "ai",
+      "role": "instrument"
+    },
+    "role-based-collaboration": {
+      "label": "Role-based collaboration",
+      "type": "concept",
+      "domain": "culture",
+      "role": "counter-position"
+    },
+    "skill-based-work": {
+      "label": "Skill-based work",
+      "type": "concept",
+      "domain": "culture",
+      "role": "position"
+    },
+    "building-as-specification": {
+      "label": "Building as specification",
+      "type": "discipline",
+      "domain": "design",
+      "role": "position"
+    },
+    "u2": {
+      "label": "U2",
+      "type": "person"
+    },
+    "creative-longevity": {
+      "label": "Creative longevity",
+      "type": "concept",
+      "domain": "culture"
+    },
+    "non-linear-thinking": {
+      "label": "non-linear-thinking",
+      "type": "concept",
+      "domain": "culture",
+      "role": "position"
+    },
+    "serendipity": {
+      "label": "serendipity",
+      "type": "concept",
+      "domain": "culture"
+    },
+    "personal-web": {
+      "label": "personal-web",
+      "type": "method",
+      "domain": "culture"
+    },
+    "algorithmic-feed": {
+      "label": "algorithmic-feed",
+      "type": "metaphor",
+      "domain": "culture",
+      "role": "counter-position"
+    },
+    "writing-as-craft": {
+      "label": "writing-as-craft",
+      "type": "concept",
+      "domain": "culture",
+      "role": "position"
+    },
+    "content-fragmentation": {
+      "label": "content-fragmentation",
+      "type": "phenomenon",
+      "domain": "culture",
+      "role": "counter-position"
+    },
+    "ai-as-writing-partner": {
+      "label": "ai-as-writing-partner",
+      "type": "metaphor",
+      "domain": "ai"
+    },
+    "personal-knowledge-management": {
+      "label": "personal-knowledge-management",
+      "type": "method",
+      "domain": "culture",
+      "role": "position"
+    },
+    "structured-input": {
+      "label": "Structured input",
+      "type": "mechanism",
+      "domain": "ai",
+      "role": "instrument"
+    },
+    "consent-design": {
+      "label": "Consent design",
+      "type": "discipline",
+      "domain": "design"
+    },
+    "llmops": {
+      "label": "LLMOps",
+      "type": "technology",
+      "domain": "ai"
+    },
+    "llm-evals": {
+      "label": "LLM evals",
+      "type": "discipline",
+      "domain": "ai",
+      "role": "instrument"
+    },
+    "llm-observability": {
+      "label": "LLM observability",
+      "type": "mechanism",
+      "domain": "ai",
+      "role": "instrument"
+    },
+    "graphrag": {
+      "label": "GraphRAG",
+      "type": "technology",
+      "domain": "ai",
+      "role": "instrument"
+    },
+    "systems-thinking": {
+      "label": "Systems thinking",
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "framework"
+    },
+    "linguistics": {
+      "label": "Linguistics",
+      "type": "discipline",
+      "domain": "linguistics"
+    },
+    "llm-wiki": {
+      "label": "LLM Wiki",
+      "type": "mechanism",
+      "domain": "ai",
+      "role": "instrument"
+    },
+    "retrieval-augmented-generation": {
+      "label": "Retrieval-augmented generation",
+      "type": "mechanism",
+      "domain": "ai",
+      "role": "instrument"
+    },
+    "nora-bateson": {
+      "label": "Nora Bateson",
+      "type": "person"
+    },
+    "gregory-bateson": {
+      "label": "Gregory Bateson",
+      "type": "person"
+    },
+    "warm-data": {
+      "label": "Warm data",
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "position"
+    },
+    "reductionism": {
+      "label": "Reductionism",
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "counter-position"
+    }
+  },
+  "sources": {
+    "nora-bateson-ways-of-knowing": {
+      "label": "Nora Bateson: \"How our ways of knowing shape our collective future\"",
+      "url": "https://re-generation.cc/en/longread/nora-bateson/",
+      "date": "2026-04-18",
+      "summary": "Nora Bateson argues that applying static, extractable data to living systems is fundamentally dangerous, and that meaning only emerges through relational context. She proposes \"warm data\" as an alternative epistemology that understands information through interconnection across people, cultures, and ecological systems, rather than through reductionist measurement."
+    }
+  },
+  "associations": [
+    {
+      "subject": "dialectical-thinking",
+      "predicate": "attributed-to",
+      "object": "g-w-f-hegel",
+      "source": "thinking-in-action-precision-matters",
+      "collection": "jottings"
+    },
+    {
+      "subject": "dialectical-thinking",
+      "predicate": "structured-as",
+      "object": "thesis-antithesis-synthesis",
+      "source": "thinking-in-action-precision-matters",
+      "collection": "jottings"
+    },
+    {
+      "subject": "dialectical-thinking",
+      "predicate": "counters",
+      "object": "epistemic-bias",
+      "source": "thinking-in-action-precision-matters",
+      "collection": "jottings"
+    },
+    {
+      "subject": "andrej-karpathy",
+      "predicate": "demonstrates",
+      "object": "dialectical-thinking",
+      "source": "thinking-in-action-precision-matters",
+      "collection": "jottings"
+    },
+    {
+      "subject": "llms",
+      "predicate": "reinforces",
+      "object": "epistemic-bias",
+      "source": "thinking-in-action-precision-matters",
+      "collection": "jottings"
+    },
+    {
+      "subject": "conviction",
+      "predicate": "contrasted-with",
+      "object": "opinion",
+      "source": "thinking-in-action-precision-matters",
+      "collection": "jottings"
+    },
+    {
+      "subject": "rhetoric",
+      "predicate": "contrasted-with",
+      "object": "argument",
+      "source": "thinking-in-action-precision-matters",
+      "collection": "jottings"
+    },
+    {
+      "subject": "llms",
+      "predicate": "generates",
+      "object": "rhetoric",
+      "source": "thinking-in-action-precision-matters",
+      "collection": "jottings"
+    },
+    {
+      "subject": "rhetoric",
+      "predicate": "exhibits",
+      "object": "indifference-to-truth",
+      "source": "thinking-in-action-precision-matters",
+      "collection": "jottings"
+    },
+    {
+      "subject": "argument",
+      "predicate": "requires",
+      "object": "ground-truth",
+      "source": "thinking-in-action-precision-matters",
+      "collection": "jottings"
+    },
+    {
+      "subject": "llms",
+      "predicate": "lacks",
+      "object": "ground-truth",
+      "source": "llm-hallucinations-knowledge-as-missing-fundamental",
+      "collection": "articles"
+    },
+    {
+      "subject": "llm-hallucinations",
+      "predicate": "caused-by",
+      "object": "probabilistic-word-prediction",
+      "source": "llm-hallucinations-knowledge-as-missing-fundamental",
+      "collection": "articles"
+    },
+    {
+      "subject": "missing-fundamental",
+      "predicate": "metaphor-for",
+      "object": "ground-truth",
+      "source": "llm-hallucinations-knowledge-as-missing-fundamental",
+      "collection": "articles"
+    },
+    {
+      "subject": "ground-truth",
+      "predicate": "inaccessible-via",
+      "object": "probabilistic-word-prediction",
+      "source": "llm-hallucinations-knowledge-as-missing-fundamental",
+      "collection": "articles"
+    },
+    {
+      "subject": "chatgpt",
+      "predicate": "instance-of",
+      "object": "llms",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "llms",
+      "predicate": "characterised-as",
+      "object": "stochastic-parrot",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "stochastic-parrot",
+      "predicate": "coined-by",
+      "object": "bender-and-gebru",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "stochastic-parrot",
+      "predicate": "coined-by",
+      "object": "timnit-gebru",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "stochastic-parrot",
+      "predicate": "coined-by",
+      "object": "emily-bender",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "bullshit",
+      "predicate": "defined-as",
+      "object": "indifference-to-truth",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "harry-g-frankfurt",
+      "predicate": "theorised-by",
+      "object": "bullshit",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "llms",
+      "predicate": "exhibits",
+      "object": "indifference-to-truth",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "llms",
+      "predicate": "violates",
+      "object": "grices-maxim-of-quality",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "grices-maxim-of-quality",
+      "predicate": "attributed-to",
+      "object": "paul-grice",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "grices-maxim-of-quality",
+      "predicate": "instance-of",
+      "object": "cooperative-principle",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "cooperative-principle",
+      "predicate": "attributed-to",
+      "object": "paul-grice",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "grices-maxim-of-quality",
+      "predicate": "presupposes",
+      "object": "conversational-grounding",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "probabilistic-word-prediction",
+      "predicate": "leads-to",
+      "object": "indifference-to-truth",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "cognitive-laziness",
+      "predicate": "reinforces",
+      "object": "indifference-to-truth",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "designing-for-doubt",
+      "predicate": "counters",
+      "object": "indifference-to-truth",
+      "source": "why-chatgpt-is-bullshit-and-why-we-should-design-for-that",
+      "collection": "articles"
+    },
+    {
+      "subject": "conversation-metaphor",
+      "predicate": "breaks-down-for",
+      "object": "genai",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "llms",
+      "predicate": "lacks",
+      "object": "conversational-grounding",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "conversation-metaphor",
+      "predicate": "presupposes",
+      "object": "conversational-grounding",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "delegation-metaphor",
+      "predicate": "better-fits",
+      "object": "agentic-ai",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "conversation-design",
+      "predicate": "risks",
+      "object": "anthropomorphism",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "indifference-to-truth",
+      "predicate": "incompatible-with",
+      "object": "conversational-grounding",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "conversational-grounding",
+      "predicate": "attributed-to",
+      "object": "herbert-clark",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "conversational-grounding",
+      "predicate": "attributed-to",
+      "object": "susan-brennan",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "conversation-metaphor",
+      "predicate": "leads-to",
+      "object": "anthropomorphism",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "conversation-design",
+      "predicate": "leads-to",
+      "object": "emotional-labor",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "note-taking-metaphor",
+      "predicate": "better-fits",
+      "object": "genai",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "metacognition",
+      "predicate": "better-fits",
+      "object": "genai",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "situated-action",
+      "predicate": "attributed-to",
+      "object": "lucy-suchman",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "inner-dialog-metaphor",
+      "predicate": "better-fits",
+      "object": "genai",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "llms",
+      "predicate": "lacks",
+      "object": "situated-action",
+      "source": "is-conversation-still-a-useful-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "accordion-editing",
+      "predicate": "attributed-to",
+      "object": "jakob-nielsen",
+      "source": "conversational-interfaces-are-not-easy",
+      "collection": "articles"
+    },
+    {
+      "subject": "accordion-editing",
+      "predicate": "attributed-to",
+      "object": "don-norman",
+      "source": "conversational-interfaces-are-not-easy",
+      "collection": "articles"
+    },
+    {
+      "subject": "apple-picking",
+      "predicate": "attributed-to",
+      "object": "jakob-nielsen",
+      "source": "conversational-interfaces-are-not-easy",
+      "collection": "articles"
+    },
+    {
+      "subject": "apple-picking",
+      "predicate": "attributed-to",
+      "object": "don-norman",
+      "source": "conversational-interfaces-are-not-easy",
+      "collection": "articles"
+    },
+    {
+      "subject": "articulation-barrier",
+      "predicate": "attributed-to",
+      "object": "jakob-nielsen",
+      "source": "conversational-interfaces-are-not-easy",
+      "collection": "articles"
+    },
+    {
+      "subject": "conversational-interface",
+      "predicate": "leads-to",
+      "object": "cognitive-load",
+      "source": "conversational-interfaces-are-not-easy",
+      "collection": "articles"
+    },
+    {
+      "subject": "direct-manipulation",
+      "predicate": "counters",
+      "object": "articulation-barrier",
+      "source": "conversational-interfaces-are-not-easy",
+      "collection": "articles"
+    },
+    {
+      "subject": "context-engineering",
+      "predicate": "attributed-to",
+      "object": "andrej-karpathy",
+      "source": "context-engineering-lets-call-it-design",
+      "collection": "articles"
+    },
+    {
+      "subject": "context-design",
+      "predicate": "counters",
+      "object": "context-engineering",
+      "source": "context-engineering-lets-call-it-design",
+      "collection": "articles"
+    },
+    {
+      "subject": "context-design",
+      "predicate": "instance-of",
+      "object": "information-architecture",
+      "source": "context-engineering-lets-call-it-design",
+      "collection": "articles"
+    },
+    {
+      "subject": "system-prompt",
+      "predicate": "instance-of",
+      "object": "context-design",
+      "source": "context-engineering-lets-call-it-design",
+      "collection": "articles"
+    },
+    {
+      "subject": "context-window",
+      "predicate": "structured-as",
+      "object": "semantic-information-types",
+      "source": "context-engineering-lets-call-it-design",
+      "collection": "articles"
+    },
+    {
+      "subject": "llms",
+      "predicate": "lacks",
+      "object": "ground-truth",
+      "source": "llm-hallucinations-knowledge-as-missing-fundamental",
+      "collection": "articles"
+    },
+    {
+      "subject": "llm-hallucinations",
+      "predicate": "caused-by",
+      "object": "probabilistic-word-prediction",
+      "source": "llm-hallucinations-knowledge-as-missing-fundamental",
+      "collection": "articles"
+    },
+    {
+      "subject": "llm-hallucinations",
+      "predicate": "characterised-as",
+      "object": "confabulation",
+      "source": "llm-hallucinations-knowledge-as-missing-fundamental",
+      "collection": "articles"
+    },
+    {
+      "subject": "missing-fundamental",
+      "predicate": "metaphor-for",
+      "object": "ground-truth",
+      "source": "llm-hallucinations-knowledge-as-missing-fundamental",
+      "collection": "articles"
+    },
+    {
+      "subject": "ground-truth",
+      "predicate": "inaccessible-via",
+      "object": "probabilistic-word-prediction",
+      "source": "llm-hallucinations-knowledge-as-missing-fundamental",
+      "collection": "articles"
+    },
+    {
+      "subject": "anthropocentrism",
+      "predicate": "presupposes",
+      "object": "anthropomorphism",
+      "source": "reading-notes-bacteria-to-ai",
+      "collection": "seeds"
+    },
+    {
+      "subject": "cognitive-assemblage",
+      "predicate": "theorised-by",
+      "object": "n-katherine-hayles",
+      "source": "reading-notes-bacteria-to-ai",
+      "collection": "seeds"
+    },
+    {
+      "subject": "nonconscious-cognition",
+      "predicate": "counters",
+      "object": "anthropocentrism",
+      "source": "reading-notes-bacteria-to-ai",
+      "collection": "seeds"
+    },
+    {
+      "subject": "cognitive-assemblage",
+      "predicate": "demonstrates",
+      "object": "nonconscious-cognition",
+      "source": "reading-notes-bacteria-to-ai",
+      "collection": "seeds"
+    },
+    {
+      "subject": "llms",
+      "predicate": "instance-of",
+      "object": "cognitive-assemblage",
+      "source": "reading-notes-bacteria-to-ai",
+      "collection": "seeds"
+    },
+    {
+      "subject": "umwelt",
+      "predicate": "incompatible-with",
+      "object": "anthropocentrism",
+      "source": "reading-notes-bacteria-to-ai",
+      "collection": "seeds"
+    },
+    {
+      "subject": "digital-garden",
+      "predicate": "contrasted-with",
+      "object": "stream-metaphor",
+      "source": "garden-as-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "digital-garden",
+      "predicate": "leads-to",
+      "object": "thinking-in-public",
+      "source": "garden-as-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "maturity-system",
+      "predicate": "instance-of",
+      "object": "digital-garden",
+      "source": "garden-as-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "genai",
+      "predicate": "risks",
+      "object": "thinking-in-public",
+      "source": "garden-as-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "digital-garden",
+      "predicate": "demonstrates",
+      "object": "metacognition",
+      "source": "garden-as-metaphor",
+      "collection": "articles"
+    },
+    {
+      "subject": "common-ground",
+      "predicate": "theorised-by",
+      "object": "herbert-clark",
+      "source": "grounding-in-communication",
+      "collection": "library"
+    },
+    {
+      "subject": "common-ground",
+      "predicate": "theorised-by",
+      "object": "susan-brennan",
+      "source": "grounding-in-communication",
+      "collection": "library"
+    },
+    {
+      "subject": "conversational-grounding",
+      "predicate": "presupposes",
+      "object": "common-ground",
+      "source": "grounding-in-communication",
+      "collection": "library"
+    },
+    {
+      "subject": "conversational-grounding",
+      "predicate": "leads-to",
+      "object": "common-ground",
+      "source": "grounding-in-communication",
+      "collection": "library"
+    },
+    {
+      "subject": "least-collaborative-effort",
+      "predicate": "counters",
+      "object": "cooperative-principle",
+      "source": "grounding-in-communication",
+      "collection": "library"
+    },
+    {
+      "subject": "least-collaborative-effort",
+      "predicate": "attributed-to",
+      "object": "herbert-clark",
+      "source": "grounding-in-communication",
+      "collection": "library"
+    },
+    {
+      "subject": "communication-medium",
+      "predicate": "structured-as",
+      "object": "least-collaborative-effort",
+      "source": "grounding-in-communication",
+      "collection": "library"
+    },
+    {
+      "subject": "llms",
+      "predicate": "lacks",
+      "object": "conversational-grounding",
+      "source": "grounding-gaps-in-language-model-generations",
+      "collection": "library"
+    },
+    {
+      "subject": "grounding-gap",
+      "predicate": "caused-by",
+      "object": "preference-optimization",
+      "source": "grounding-gaps-in-language-model-generations",
+      "collection": "library"
+    },
+    {
+      "subject": "preference-optimization",
+      "predicate": "leads-to",
+      "object": "indifference-to-truth",
+      "source": "grounding-gaps-in-language-model-generations",
+      "collection": "library"
+    },
+    {
+      "subject": "common-ground",
+      "predicate": "presupposes",
+      "object": "conversational-grounding",
+      "source": "grounding-gaps-in-language-model-generations",
+      "collection": "library"
+    },
+    {
+      "subject": "llms",
+      "predicate": "characterised-as",
+      "object": "presumptive-grounding",
+      "source": "grounding-gaps-in-language-model-generations",
+      "collection": "library"
+    },
+    {
+      "subject": "grounding-gap",
+      "predicate": "attributed-to",
+      "object": "omar-shaikh",
+      "source": "grounding-gaps-in-language-model-generations",
+      "collection": "library"
+    },
+    {
+      "subject": "grounding-gap",
+      "predicate": "attributed-to",
+      "object": "diyi-yang",
+      "source": "grounding-gaps-in-language-model-generations",
+      "collection": "library"
+    },
+    {
+      "subject": "grounding-gap",
+      "predicate": "attributed-to",
+      "object": "dan-jurafsky",
+      "source": "grounding-gaps-in-language-model-generations",
+      "collection": "library"
+    },
+    {
+      "subject": "claude-code",
+      "predicate": "leads-to",
+      "object": "building-as-specification",
+      "source": "from-role-to-skills-how-claude-code-desilos-the-future-of-work",
+      "collection": "jottings"
+    },
+    {
+      "subject": "genai",
+      "predicate": "counters",
+      "object": "role-based-collaboration",
+      "source": "from-role-to-skills-how-claude-code-desilos-the-future-of-work",
+      "collection": "jottings"
+    },
+    {
+      "subject": "skill-based-work",
+      "predicate": "contrasted-with",
+      "object": "role-based-collaboration",
+      "source": "from-role-to-skills-how-claude-code-desilos-the-future-of-work",
+      "collection": "jottings"
+    },
+    {
+      "subject": "claude-code",
+      "predicate": "leads-to",
+      "object": "skill-based-work",
+      "source": "from-role-to-skills-how-claude-code-desilos-the-future-of-work",
+      "collection": "jottings"
+    },
+    {
+      "subject": "claude-code",
+      "predicate": "demonstrates",
+      "object": "metacognition",
+      "source": "from-role-to-skills-how-claude-code-desilos-the-future-of-work",
+      "collection": "jottings"
+    },
+    {
+      "subject": "claude-code",
+      "predicate": "leads-to",
+      "object": "digital-garden",
+      "source": "video-welcome-to-my-digital-garden",
+      "collection": "videos"
+    },
+    {
+      "subject": "digital-garden",
+      "predicate": "demonstrates",
+      "object": "thinking-in-public",
+      "source": "video-welcome-to-my-digital-garden",
+      "collection": "videos"
+    },
+    {
+      "subject": "u2",
+      "predicate": "exhibits",
+      "object": "creative-longevity",
+      "source": "u2-easter-parade",
+      "collection": "jottings"
+    },
+    {
+      "subject": "digital-garden",
+      "predicate": "counters",
+      "object": "algorithmic-feed",
+      "source": "a-digital-garden-as-central-space"
+    },
+    {
+      "subject": "digital-garden",
+      "predicate": "enables",
+      "object": "non-linear-thinking",
+      "source": "a-digital-garden-as-central-space"
+    },
+    {
+      "subject": "digital-garden",
+      "predicate": "inspired-by",
+      "object": "personal-web",
+      "source": "a-digital-garden-as-central-space"
+    },
+    {
+      "subject": "serendipity",
+      "predicate": "characterised-as",
+      "object": "organising-principle",
+      "source": "a-digital-garden-as-central-space"
+    },
+    {
+      "subject": "writing-as-craft",
+      "predicate": "contrasts-with",
+      "object": "algorithmic-feed",
+      "source": "a-digital-garden-as-central-space"
+    },
+    {
+      "subject": "personal-web",
+      "predicate": "preceded",
+      "object": "algorithmic-feed",
+      "source": "a-digital-garden-as-central-space"
+    },
+    {
+      "subject": "ai-as-writing-partner",
+      "predicate": "supports",
+      "object": "writing-as-craft",
+      "source": "a-digital-garden-as-central-space"
+    },
+    {
+      "subject": "non-linear-thinking",
+      "predicate": "enables",
+      "object": "serendipity",
+      "source": "a-digital-garden-as-central-space"
+    },
+    {
+      "subject": "structured-input",
+      "predicate": "better-fits",
+      "object": "agentic-ai",
+      "source": "creative-prompts-april-2026",
+      "collection": "jottings"
+    },
+    {
+      "subject": "llms",
+      "predicate": "exhibits",
+      "object": "nonconscious-cognition",
+      "source": "creative-prompts-april-2026",
+      "collection": "jottings"
+    },
+    {
+      "subject": "digital-garden",
+      "predicate": "counters",
+      "object": "algorithmic-feed",
+      "source": "creative-prompts-april-2026",
+      "collection": "jottings"
+    },
+    {
+      "subject": "personal-web",
+      "predicate": "counters",
+      "object": "algorithmic-feed",
+      "source": "creative-prompts-april-2026",
+      "collection": "jottings"
+    },
+    {
+      "subject": "agentic-ai",
+      "predicate": "generates",
+      "object": "consent-design",
+      "source": "creative-prompts-april-2026",
+      "collection": "jottings"
+    },
+    {
+      "subject": "conversation-design",
+      "predicate": "leads-to",
+      "object": "llmops",
+      "source": "llmops-analyst-conversation-designers-next-career-step",
+      "collection": "articles"
+    },
+    {
+      "subject": "llm-evals",
+      "predicate": "characterised-as",
+      "object": "system-prompt",
+      "source": "llmops-analyst-conversation-designers-next-career-step",
+      "collection": "articles"
+    },
+    {
+      "subject": "llmops",
+      "predicate": "requires",
+      "object": "systems-thinking",
+      "source": "llmops-analyst-conversation-designers-next-career-step",
+      "collection": "articles"
+    },
+    {
+      "subject": "llm-evals",
+      "predicate": "requires",
+      "object": "linguistics",
+      "source": "llmops-analyst-conversation-designers-next-career-step",
+      "collection": "articles"
+    },
+    {
+      "subject": "llm-evals",
+      "predicate": "counters",
+      "object": "llm-hallucinations",
+      "source": "llmops-analyst-conversation-designers-next-career-step",
+      "collection": "articles"
+    },
+    {
+      "subject": "llm-observability",
+      "predicate": "instance-of",
+      "object": "llmops",
+      "source": "llmops-analyst-conversation-designers-next-career-step",
+      "collection": "articles"
+    },
+    {
+      "subject": "llm-wiki",
+      "predicate": "attributed-to",
+      "object": "andrej-karpathy",
+      "source": "video-i-implemented-karpathys-llm-wiki-method-on-my-digital-garden",
+      "collection": "videos"
+    },
+    {
+      "subject": "llm-wiki",
+      "predicate": "counters",
+      "object": "retrieval-augmented-generation",
+      "source": "video-i-implemented-karpathys-llm-wiki-method-on-my-digital-garden",
+      "collection": "videos"
+    },
+    {
+      "subject": "digital-garden",
+      "predicate": "instance-of",
+      "object": "llm-wiki",
+      "source": "video-i-implemented-karpathys-llm-wiki-method-on-my-digital-garden",
+      "collection": "videos"
+    },
+    {
+      "subject": "llms",
+      "predicate": "generates",
+      "object": "llm-wiki",
+      "source": "video-i-implemented-karpathys-llm-wiki-method-on-my-digital-garden",
+      "collection": "videos"
+    },
+    {
+      "subject": "llm-wiki",
+      "predicate": "leads-to",
+      "object": "personal-knowledge-management",
+      "source": "video-i-implemented-karpathys-llm-wiki-method-on-my-digital-garden",
+      "collection": "videos"
+    },
+    {
+      "subject": "warm-data",
+      "predicate": "counters",
+      "object": "reductionism",
+      "source": "nora-bateson-ways-of-knowing"
+    },
+    {
+      "subject": "warm-data",
+      "predicate": "coined-by",
+      "object": "nora-bateson",
+      "source": "nora-bateson-ways-of-knowing"
+    },
+    {
+      "subject": "systems-thinking",
+      "predicate": "theorised-by",
+      "object": "gregory-bateson",
+      "source": "nora-bateson-ways-of-knowing"
+    },
+    {
+      "subject": "warm-data",
+      "predicate": "presupposes",
+      "object": "systems-thinking",
+      "source": "nora-bateson-ways-of-knowing"
+    },
+    {
+      "subject": "reductionism",
+      "predicate": "risks",
+      "object": "ground-truth",
+      "source": "nora-bateson-ways-of-knowing"
+    },
+    {
+      "subject": "reductionism",
+      "predicate": "exhibits",
+      "object": "epistemic-bias",
+      "source": "nora-bateson-ways-of-knowing"
+    }
+  ]
+}

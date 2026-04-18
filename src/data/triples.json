@@ -2,28 +2,13 @@
   "_types": [
     "person",
     "technology",
-    "technology-category",
-    "technical-mechanism",
-    "technical-phenomenon",
-    "philosophical-method",
-    "philosophical-framework",
-    "philosophical-concept",
-    "epistemological-concept",
-    "epistemic-stance",
-    "cognitive-tendency",
-    "belief-type",
-    "linguistic-concept",
-    "linguistic-principle",
-    "communication-type",
-    "theoretical-concept",
-    "interaction-metaphor",
-    "design-discipline",
-    "acoustic-concept",
-    "interaction-pattern",
-    "methodology",
-    "social-phenomenon",
-    "artefact",
-    "historical-event"
+    "mechanism",
+    "phenomenon",
+    "discipline",
+    "concept",
+    "metaphor",
+    "principle",
+    "method"
   ],
   "_predicates": [
     "attributed-to",
@@ -107,203 +92,273 @@
     },
     "llms": {
       "label": "LLMs",
-      "type": "technology"
+      "type": "technology",
+      "domain": "ai",
+      "role": "instrument"
     },
     "chatgpt": {
       "label": "ChatGPT",
-      "type": "technology"
+      "type": "technology",
+      "domain": "ai"
     },
     "genai": {
       "label": "GenAI",
-      "type": "technology"
+      "type": "technology",
+      "domain": "ai"
     },
     "agentic-ai": {
       "label": "Agentic AI",
-      "type": "technology"
+      "type": "technology",
+      "domain": "ai"
     },
     "jasper-ai": {
       "label": "Jasper.ai",
-      "type": "technology"
+      "type": "technology",
+      "domain": "ai"
     },
     "conversational-interface": {
       "label": "Conversational interface",
-      "type": "technology-category"
+      "type": "technology",
+      "domain": "linguistics"
     },
     "context-window": {
       "label": "Context window",
-      "type": "technical-mechanism"
+      "type": "mechanism",
+      "domain": "ai",
+      "role": "instrument"
     },
     "system-prompt": {
       "label": "System prompt",
-      "type": "technical-mechanism"
+      "type": "mechanism",
+      "domain": "ai",
+      "role": "instrument"
     },
     "context-engineering": {
       "label": "Context engineering",
-      "type": "theoretical-concept"
+      "type": "concept",
+      "domain": "ai"
     },
     "context-design": {
       "label": "Context design",
-      "type": "design-discipline"
+      "type": "discipline",
+      "domain": "design",
+      "role": "position"
     },
     "semantic-information-types": {
       "label": "Semantic information types",
-      "type": "design-discipline"
+      "type": "discipline",
+      "domain": "design"
     },
     "information-architecture": {
       "label": "Information architecture",
-      "type": "design-discipline"
+      "type": "discipline",
+      "domain": "design",
+      "role": "instrument"
     },
     "instructional-design": {
       "label": "Instructional design",
-      "type": "design-discipline"
+      "type": "discipline",
+      "domain": "design"
     },
     "information-mapping": {
       "label": "Information mapping",
-      "type": "design-discipline"
+      "type": "discipline",
+      "domain": "design"
     },
     "topic-based-writing": {
       "label": "Topic-based writing",
-      "type": "design-discipline"
+      "type": "discipline",
+      "domain": "design"
     },
     "technical-authoring": {
       "label": "Technical authoring",
-      "type": "design-discipline"
+      "type": "discipline",
+      "domain": "design"
     },
     "dialectical-thinking": {
       "label": "Dialectical thinking",
-      "type": "philosophical-method"
+      "type": "method",
+      "domain": "philosophy",
+      "role": "framework"
     },
     "thesis-antithesis-synthesis": {
       "label": "Thesis-antithesis-synthesis",
-      "type": "philosophical-framework"
+      "type": "method",
+      "domain": "philosophy",
+      "role": "framework"
     },
     "epistemic-bias": {
       "label": "Epistemic bias",
-      "type": "cognitive-tendency"
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "framework"
     },
     "conviction": {
       "label": "Conviction",
-      "type": "belief-type"
+      "type": "concept",
+      "domain": "philosophy"
     },
     "opinion": {
       "label": "Opinion",
-      "type": "belief-type"
+      "type": "concept",
+      "domain": "philosophy"
     },
     "rhetoric": {
       "label": "Rhetoric",
-      "type": "communication-type"
+      "type": "method",
+      "domain": "linguistics"
     },
     "argument": {
       "label": "Argument",
-      "type": "communication-type"
+      "type": "method",
+      "domain": "linguistics"
     },
     "ground-truth": {
       "label": "Ground truth",
-      "type": "epistemological-concept"
+      "type": "concept",
+      "domain": "philosophy"
     },
     "indifference-to-truth": {
       "label": "Indifference to truth",
-      "type": "epistemic-stance"
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "counter-position"
     },
     "bullshit": {
       "label": "Bullshit",
-      "type": "philosophical-concept"
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "counter-position"
     },
     "stochastic-parrot": {
       "label": "Stochastic parrot",
-      "type": "theoretical-concept"
+      "type": "concept",
+      "domain": "ai",
+      "role": "framework"
     },
     "llm-hallucinations": {
       "label": "LLM hallucinations",
-      "type": "technical-phenomenon"
+      "type": "phenomenon",
+      "domain": "ai"
     },
     "confabulation": {
       "label": "Confabulation",
-      "type": "technical-phenomenon"
+      "type": "phenomenon",
+      "domain": "ai"
     },
     "probabilistic-word-prediction": {
       "label": "Probabilistic word prediction",
-      "type": "technical-mechanism"
+      "type": "mechanism",
+      "domain": "ai"
     },
     "missing-fundamental": {
       "label": "Missing fundamental",
-      "type": "acoustic-concept"
+      "type": "concept",
+      "domain": "philosophy"
     },
     "grices-maxim-of-quality": {
       "label": "Grice's maxim of quality",
-      "type": "linguistic-principle"
+      "type": "principle",
+      "domain": "linguistics",
+      "role": "framework"
     },
     "conversational-grounding": {
       "label": "Conversational grounding",
-      "type": "linguistic-concept"
+      "type": "principle",
+      "domain": "linguistics",
+      "role": "framework"
     },
     "conversation-metaphor": {
       "label": "Conversation metaphor",
-      "type": "interaction-metaphor"
+      "type": "metaphor",
+      "domain": "design"
     },
     "delegation-metaphor": {
       "label": "Delegation metaphor",
-      "type": "interaction-metaphor"
+      "type": "metaphor",
+      "domain": "design"
     },
     "note-taking-metaphor": {
       "label": "Note-taking metaphor",
-      "type": "interaction-metaphor"
+      "type": "metaphor",
+      "domain": "design"
     },
     "anthropomorphism": {
       "label": "Anthropomorphism",
-      "type": "cognitive-tendency"
+      "type": "concept",
+      "domain": "design",
+      "role": "counter-position"
     },
     "conversation-design": {
       "label": "Conversation design",
-      "type": "design-discipline"
+      "type": "discipline",
+      "domain": "design",
+      "role": "instrument"
     },
     "designing-for-doubt": {
       "label": "Designing for doubt",
-      "type": "design-discipline"
+      "type": "discipline",
+      "domain": "design",
+      "role": "position"
     },
     "direct-manipulation": {
       "label": "Direct manipulation",
-      "type": "design-discipline"
+      "type": "discipline",
+      "domain": "design"
     },
     "cooperative-principle": {
       "label": "Cooperative principle",
-      "type": "linguistic-principle"
+      "type": "principle",
+      "domain": "linguistics",
+      "role": "framework"
     },
     "cognitive-laziness": {
       "label": "Cognitive laziness",
-      "type": "cognitive-tendency"
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "counter-position"
     },
     "emotional-labor": {
       "label": "Emotional labor",
-      "type": "theoretical-concept"
+      "type": "concept",
+      "domain": "design"
     },
     "metacognition": {
       "label": "Metacognition",
-      "type": "epistemological-concept"
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "framework"
     },
     "articulation-barrier": {
       "label": "Articulation barrier",
-      "type": "epistemological-concept"
+      "type": "concept",
+      "domain": "design"
     },
     "cognitive-load": {
       "label": "Cognitive load",
-      "type": "epistemological-concept"
+      "type": "concept",
+      "domain": "design"
     },
     "situated-action": {
       "label": "Situated action",
-      "type": "theoretical-concept"
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "framework"
     },
     "accordion-editing": {
       "label": "Accordion editing",
-      "type": "interaction-metaphor"
+      "type": "metaphor",
+      "domain": "design"
     },
     "apple-picking": {
       "label": "Apple picking",
-      "type": "interaction-metaphor"
+      "type": "metaphor",
+      "domain": "design"
     },
     "inner-dialog-metaphor": {
       "label": "Inner dialog metaphor",
-      "type": "interaction-metaphor"
+      "type": "metaphor",
+      "domain": "design"
     },
     "n-katherine-hayles": {
       "label": "N. Katherine Hayles",
@@ -311,35 +366,48 @@
     },
     "anthropocentrism": {
       "label": "Anthropocentrism",
-      "type": "philosophical-concept"
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "counter-position"
     },
     "cognitive-assemblage": {
       "label": "Cognitive assemblage",
-      "type": "theoretical-concept"
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "framework"
     },
     "nonconscious-cognition": {
       "label": "Nonconscious cognition",
-      "type": "theoretical-concept"
+      "type": "concept",
+      "domain": "philosophy"
     },
     "umwelt": {
       "label": "Umwelt",
-      "type": "theoretical-concept"
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "framework"
     },
     "digital-garden": {
       "label": "Digital garden",
-      "type": "interaction-metaphor"
+      "type": "metaphor",
+      "domain": "culture",
+      "role": "position"
     },
     "stream-metaphor": {
       "label": "Stream",
-      "type": "interaction-metaphor"
+      "type": "metaphor",
+      "domain": "culture"
     },
     "maturity-system": {
       "label": "Maturity system",
-      "type": "theoretical-concept"
+      "type": "concept",
+      "domain": "culture"
     },
     "thinking-in-public": {
       "label": "Thinking in public",
-      "type": "epistemic-stance"
+      "type": "method",
+      "domain": "culture",
+      "role": "position"
     },
     "maggie-appleton": {
       "label": "Maggie Appleton",
@@ -347,31 +415,39 @@
     },
     "common-ground": {
       "label": "Common ground",
-      "type": "linguistic-concept"
+      "type": "principle",
+      "domain": "linguistics",
+      "role": "framework"
     },
     "least-collaborative-effort": {
       "label": "Least collaborative effort",
-      "type": "linguistic-principle"
+      "type": "principle",
+      "domain": "linguistics"
     },
     "communication-medium": {
       "label": "Communication medium",
-      "type": "theoretical-concept"
+      "type": "concept",
+      "domain": "culture"
     },
     "grounding-gap": {
       "label": "Grounding gap",
-      "type": "technical-phenomenon"
+      "type": "phenomenon",
+      "domain": "ai"
     },
     "presumptive-grounding": {
       "label": "Presumptive grounding",
-      "type": "technical-phenomenon"
+      "type": "phenomenon",
+      "domain": "ai"
     },
     "preference-optimization": {
       "label": "Preference optimization",
-      "type": "technical-mechanism"
+      "type": "mechanism",
+      "domain": "ai"
     },
     "instruction-tuning": {
       "label": "Instruction tuning",
-      "type": "technical-mechanism"
+      "type": "mechanism",
+      "domain": "ai"
     },
     "omar-shaikh": {
       "label": "Omar Shaikh",
@@ -387,19 +463,27 @@
     },
     "claude-code": {
       "label": "Claude Code",
-      "type": "technology"
+      "type": "technology",
+      "domain": "ai",
+      "role": "instrument"
     },
     "role-based-collaboration": {
       "label": "Role-based collaboration",
-      "type": "theoretical-concept"
+      "type": "concept",
+      "domain": "culture",
+      "role": "counter-position"
     },
     "skill-based-work": {
       "label": "Skill-based work",
-      "type": "theoretical-concept"
+      "type": "concept",
+      "domain": "culture",
+      "role": "position"
     },
     "building-as-specification": {
       "label": "Building as specification",
-      "type": "design-discipline"
+      "type": "discipline",
+      "domain": "design",
+      "role": "position"
     },
     "u2": {
       "label": "U2",
@@ -407,79 +491,110 @@
     },
     "creative-longevity": {
       "label": "Creative longevity",
-      "type": "theoretical-concept"
+      "type": "concept",
+      "domain": "culture"
     },
     "non-linear-thinking": {
       "label": "non-linear-thinking",
-      "type": "concept"
+      "type": "concept",
+      "domain": "culture",
+      "role": "position"
     },
     "serendipity": {
       "label": "serendipity",
-      "type": "concept"
+      "type": "concept",
+      "domain": "culture"
     },
     "personal-web": {
       "label": "personal-web",
-      "type": "social-phenomenon"
+      "type": "method",
+      "domain": "culture"
     },
     "algorithmic-feed": {
       "label": "algorithmic-feed",
-      "type": "artefact"
+      "type": "metaphor",
+      "domain": "culture",
+      "role": "counter-position"
     },
     "writing-as-craft": {
       "label": "writing-as-craft",
-      "type": "concept"
+      "type": "concept",
+      "domain": "culture",
+      "role": "position"
     },
     "content-fragmentation": {
       "label": "content-fragmentation",
-      "type": "social-phenomenon"
+      "type": "phenomenon",
+      "domain": "culture",
+      "role": "counter-position"
     },
     "ai-as-writing-partner": {
       "label": "ai-as-writing-partner",
-      "type": "interaction-pattern"
+      "type": "metaphor",
+      "domain": "ai"
     },
     "personal-knowledge-management": {
       "label": "personal-knowledge-management",
-      "type": "methodology"
+      "type": "method",
+      "domain": "culture",
+      "role": "position"
     },
     "structured-input": {
       "label": "Structured input",
-      "type": "technical-mechanism"
+      "type": "mechanism",
+      "domain": "ai",
+      "role": "instrument"
     },
     "consent-design": {
       "label": "Consent design",
-      "type": "design-discipline"
+      "type": "discipline",
+      "domain": "design"
     },
     "llmops": {
       "label": "LLMOps",
-      "type": "technology-category"
+      "type": "technology",
+      "domain": "ai"
     },
     "llm-evals": {
       "label": "LLM evals",
-      "type": "methodology"
+      "type": "discipline",
+      "domain": "ai",
+      "role": "instrument"
     },
     "llm-observability": {
       "label": "LLM observability",
-      "type": "technical-mechanism"
+      "type": "mechanism",
+      "domain": "ai",
+      "role": "instrument"
     },
     "graphrag": {
       "label": "GraphRAG",
-      "type": "technology"
+      "type": "technology",
+      "domain": "ai",
+      "role": "instrument"
     },
     "systems-thinking": {
       "label": "Systems thinking",
-      "type": "theoretical-concept"
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "framework"
     },
     "linguistics": {
       "label": "Linguistics",
-      "type": "design-discipline"
+      "type": "discipline",
+      "domain": "linguistics"
     },
     "llm-wiki": {
       "label": "LLM Wiki",
-      "type": "technical-mechanism"
+      "type": "mechanism",
+      "domain": "ai",
+      "role": "instrument"
     },
     "retrieval-augmented-generation": {
       "label": "Retrieval-augmented generation",
-      "type": "technical-mechanism"
+      "type": "mechanism",
+      "domain": "ai",
+      "role": "instrument"
     },
     "nora-bateson": {
       "label": "Nora Bateson",
@@ -491,11 +606,15 @@
     },
     "warm-data": {
       "label": "Warm data",
-      "type": "epistemological-concept"
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "position"
     },
     "reductionism": {
       "label": "Reductionism",
-      "type": "epistemic-stance"
+      "type": "concept",
+      "domain": "philosophy",
+      "role": "counter-position"
     }
   },
   "sources": {
