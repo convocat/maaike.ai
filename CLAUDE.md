@@ -201,9 +201,9 @@ Run: `python tools/karpathy-wiki/tools/serve.py` → http://localhost:8780. Requ
 
 ## Interaction examples
 
-See `.claude/interaction-examples.md` for a running log of great and meh exchanges. Use these as reference for tone, approach, and judgment.
+See `archive/maaike.ai/claude-notes/interaction-examples.md` in the private repo `convocat/convocat-ops` for a running log of great and meh exchanges. Use these as reference for tone, approach, and judgment.
 
-When the thread nudge fires and Maaike responds with feedback about how the interaction felt, log it there immediately: date, topic, her words, and whether it was a great or meh exchange. Do not ask for clarification — just log what she said.
+When the thread nudge fires and Maaike responds with feedback about how the interaction felt, log it there immediately (never in this repo, which is public): date, topic, her words, and whether it was a great or meh exchange. Do not ask for clarification — just log what she said.
 
 ## Library integrity — non-negotiable rules
 
